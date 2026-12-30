@@ -1,16 +1,17 @@
-## Hi there 👋
 
-<!--
-**Imad-It/Imad-It** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 About Me
 
-Here are some ideas to get you started:
+🚀 Passionate Fullstack Developer focused on building modern and scalable web applications. Always eager to learn new technologies, improve my skills, and write clean, maintainable code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Technical Skills
+
+- 💻 **Frontend:** Angular · TypeScript · JavaScript · HTML5 · CSS3
+- ⚙️ **Backend:** Java · Spring Boot · REST APIs
+- 🗄️ **Databases:** PostgreSQL · MySQL · SQL
+- 🔧 **Tools & Technologies:** Git · GitHub · Docker · IntelliJ IDEA
+
+---
+
+🌱 Always learning, always improving. 🚀
