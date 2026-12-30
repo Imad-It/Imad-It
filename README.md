@@ -8,5 +8,3 @@
 - ⚙️ **Backend:** Java · Spring Boot · REST APIs
 - 🗄️ **Databases:** PostgreSQL · MySQL · SQL
 - 🔧 **Tools & Technologies:** Git · GitHub · Docker · IntelliJ IDEA
-
-🌱 Always learning, always improving. 🚀
